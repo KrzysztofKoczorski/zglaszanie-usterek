@@ -1,0 +1,9 @@
+@layer theme, base, mui, components, utilities;
+@import "tailwindcss";
+
+body {
+  background: #f1f5f9;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
