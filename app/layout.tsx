@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
 import './globals.css';
+import AppTheme from '../components/AppTheme';
 
 export const metadata: Metadata = {
   title: 'Rejestr usterek',
@@ -13,7 +14,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="pl">
       <body>
         <AppRouterCacheProvider options={{ enableCssLayer: true }}>
-          {children}
+          <AppTheme>{children}</AppTheme>
         </AppRouterCacheProvider>
       </body>
     </html>
