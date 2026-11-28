@@ -5,7 +5,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Rejestr usterek',
-  description: 'Firmowy system zgłaszania i obsługi usterek',
+  description: 'System zgłaszania i obsługi usterek we wspólnocie mieszkaniowej',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

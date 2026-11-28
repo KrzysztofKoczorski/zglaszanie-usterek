@@ -16,7 +16,7 @@ export function filterIssues(issues: Issue[], filter: IssueFilter): Issue[] {
 }
 
 export const seedIssues: Issue[] = [
-  { id: 'demo-3', title: 'Nie działa drukarka', description: 'Drukarka nie pobiera papieru z podajnika.', location: 'Biuro, pokój 204', priority: 'Normalny', status: 'Nowe', assignee: '', createdAt: '2026-11-25T09:00:00Z' },
-  { id: 'demo-2', title: 'Awaria oświetlenia', description: 'Nie działa oświetlenie nad stanowiskiem nr 3.', location: 'Magazyn', priority: 'Wysoki', status: 'W realizacji', assignee: 'Piotr Nowak', createdAt: '2026-11-24T11:30:00Z' },
-  { id: 'demo-1', title: 'Uszkodzona klamka', description: 'Klamka nie wraca do pozycji wyjściowej.', location: 'Sala konferencyjna', priority: 'Niski', status: 'Zakończone', assignee: 'Anna Kowalska', createdAt: '2026-11-23T08:15:00Z' },
+  { id: 'demo-3', title: 'Nie działa domofon', description: 'Domofon nie otwiera drzwi wejściowych.', location: 'Klatka A, wejście', priority: 'Normalny', status: 'Nowe', assignee: '', createdAt: '2026-11-25T09:00:00Z' },
+  { id: 'demo-2', title: 'Awaria oświetlenia', description: 'Nie działa oświetlenie na drugim piętrze.', location: 'Klatka B, 2. piętro', priority: 'Wysoki', status: 'W realizacji', assignee: 'Piotr Nowak', createdAt: '2026-11-24T11:30:00Z' },
+  { id: 'demo-1', title: 'Uszkodzona klamka', description: 'Klamka nie wraca do pozycji wyjściowej.', location: 'Drzwi do rowerowni', priority: 'Niski', status: 'Zakończone', assignee: 'Anna Kowalska', createdAt: '2026-11-23T08:15:00Z' },
 ];
